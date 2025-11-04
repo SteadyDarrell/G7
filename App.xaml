@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<Application xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:G7app"
+             x:Class="G7app.App">
+    <Application.Resources>
+        <ResourceDictionary>
+            <Color x:Key="PrimaryDeep">#673AB7</Color>
+            <Color x:Key="AccentRed">#E53935</Color>
+            <Color x:Key="BackgroundColor">White</Color>
+            <Color x:Key="TextColor">#333333</Color>
+            <Color x:Key="LightGray">#EEEEEE</Color>
+
+            <!-- Global Style for Buttons -->
+            <Style TargetType="Button">
+                <Setter Property="BackgroundColor" Value="{StaticResource PrimaryDeep}" />
+                <Setter Property="TextColor" Value="White" />
+                <Setter Property="CornerRadius" Value="8" />
+                <Setter Property="FontFamily" Value="OpenSansSemibold" />
+                <Setter Property="HeightRequest" Value="45" />
+            </Style>
+
+            <!-- Global Style for Labels -->
+            <Style TargetType="Label">
+                <Setter Property="FontFamily" Value="OpenSansRegular" />
+                <Setter Property="TextColor" Value="{StaticResource TextColor}" />
+            </Style>
+
+            <!-- Define your app styles in Styles/Styles.xaml (not shown here) -->
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

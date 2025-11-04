@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="G7app.Views.LoginPage"
+    Shell.NavBarIsVisible="False"
+    BackgroundColor="White">
+
+    <Grid RowDefinitions="Auto, *, Auto" Padding="30">
+
+        <VerticalStackLayout Grid.Row="0" HorizontalOptions="Center" Spacing="5" Margin="0, 50, 0, 30">
+            <Image Source="doctor.png" HeightRequest="80" WidthRequest="80"/>
+            <Label 
+                Text="Public Health" 
+                FontSize="28" 
+                FontAttributes="Bold"
+                TextColor="#1A237E" 
+                HorizontalOptions="Center"/>
+            <Label 
+                Text="Awareness &amp; Outbreak Reporter" 
+                FontSize="18" 
+                TextColor="#1A237E" 
+                HorizontalOptions="Center"/>
+        </VerticalStackLayout>
+
+        <VerticalStackLayout Grid.Row="1" Spacing="20" VerticalOptions="Start">
+            <Label Text="Login to your account" FontSize="16" TextColor="#4CAF50" HorizontalOptions="Center"/>
+            <Image Source="heartbeat.png" HeightRequest="30" WidthRequest="30" HorizontalOptions="Center" Margin="0, -10, 0, 10"/>
+
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Email" TextColor="#333333"/>
+                <Entry Placeholder="Enter your email" Keyboard="Email" PlaceholderColor="#AAAAAA" ClearButtonVisibility="WhileEditing" />
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Password" TextColor="#333333"/>
+                <Entry Placeholder="******" IsPassword="True" PlaceholderColor="#AAAAAA" ClearButtonVisibility="WhileEditing" />
+            </VerticalStackLayout>
+
+            <Button Text="Login" BackgroundColor="#673AB7" TextColor="White" CornerRadius="10" HeightRequest="50" Margin="0, 20, 0, 0"/>
+
+            <HorizontalStackLayout HorizontalOptions="Center">
+                <Label Text="Don't have an account?" TextColor="#666666" FontSize="14"/>
+                <Button Text="Register" BackgroundColor="Transparent" TextColor="#673AB7" FontSize="14" Padding="0" Margin="5, 0, 0, 0"/>
+            </HorizontalStackLayout>
+
+        </VerticalStackLayout>
+
+        <Image Grid.Row="2" Source="footer_design.png" Aspect="AspectFill" VerticalOptions="End" HorizontalOptions="FillAndExpand" HeightRequest="100"/>
+    </Grid>
+</ContentPage>

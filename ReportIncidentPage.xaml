@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="G7app.Views.ReportIncidentPage"
+    Title="Report an Incident"
+    BackgroundColor="White">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="20">
+
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Type of Incident" TextColor="#333333" FontAttributes="Bold"/>
+                <Border StrokeShape="RoundRectangle 5" Stroke="#CCCCCC" Padding="10">
+                    <Picker 
+                        Title="Food Safety Concern" 
+                        SelectedItem="Food Safety Concern" 
+                        TextColor="#333333">
+                        <Picker.Items>
+                            <x:String>Food Safety Concern</x:String>
+                            <x:String>Infectious Disease</x:String>
+                            <x:String>Environmental Hazard</x:String>
+                        </Picker.Items>
+                    </Picker>
+                </Border>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Location" TextColor="#333333" FontAttributes="Bold"/>
+                <Border StrokeShape="RoundRectangle 5" Stroke="#CCCCCC" Padding="10">
+                    <Grid ColumnDefinitions="*, Auto">
+                        <Entry 
+                            Placeholder="Tap to select location" 
+                            PlaceholderColor="#AAAAAA" 
+                            TextColor="#333333" 
+                            IsReadOnly="True"/>
+                        <Image Grid.Column="1" Source="location_pin.png" HeightRequest="24" WidthRequest="24" HorizontalOptions="End"/>
+                    </Grid>
+                </Border>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Description" TextColor="#333333" FontAttributes="Bold"/>
+                <Editor 
+                    Placeholder="Provide more details" 
+                    PlaceholderColor="#AAAAAA" 
+                    HeightRequest="100" 
+                    TextColor="#333333"
+                    AutoSize="TextChanges"/>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Spacing="10">
+                <Label Text="Add Photo/Video" TextColor="#333333" FontAttributes="Bold"/>
+                <Border StrokeShape="RoundRectangle 10" Stroke="#673AB7" StrokeThickness="2" BackgroundColor="#F5F5FF" HeightRequest="120" HorizontalOptions="FillAndExpand">
+                    <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center" Spacing="5">
+                        <Image Source="upload_icon.png" HeightRequest="30" WidthRequest="30"/>
+                        <Label Text="Upload a file" TextColor="#673AB7"/>
+                    </VerticalStackLayout>
+                </Border>
+            </VerticalStackLayout>
+
+            <Button 
+                Text="Submit Report" 
+                BackgroundColor="#673AB7" 
+                TextColor="White" 
+                CornerRadius="10" 
+                HeightRequest="50" 
+                Margin="0, 20, 0, 0"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
